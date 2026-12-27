@@ -616,6 +616,16 @@ python perception/task/init_map_with_sonar.py \
 
 - This table is the performance in decision tasks requiring autonomous completion by MLLM-driven agents.
 
+## Perception Task
+
+  <img src="asset/img/t2.png" align=center>
+
+- This table is the performance of perception tasks across different models and conditions.
+- Values represent accuracy percentages.
+- Adding sonar means using both RGB and sonar images.
+
+## Scaling and Memory Transfer
+
 ### Scaling Analysis
 
 Mean scores for GPT-4o-mini at five exploration time limits.
@@ -637,14 +647,6 @@ Each model is evaluated without memory transfer (Baseline), with cross-task tran
 | Search for the aircraft (shallow water) | 16.9 | 20.0 | 24.8 | 11.7 | 18.1 | 27.2 |
 | Inspect the oil pipe (deep water) | 15.8 | 9.2 | 23.5 | 6.6 | 10.6 | 17.4 |
 | Search for a sunken ship (deep water) | 12.8 | 10.2 | 18.3 | 8.2 | 7.0 | 18.4 |
-
-## Perception Task
-
-  <img src="asset/img/t2.png" align=center>
-
-- This table is the performance of perception tasks across different models and conditions.
-- Values represent accuracy percentages.
-- Adding sonar means using both RGB and sonar images.
 
 # 📚 DataSets
 **The link to the dataset is as follows**\
