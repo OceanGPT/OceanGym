@@ -616,6 +616,28 @@ python perception/task/init_map_with_sonar.py \
 
 - This table is the performance in decision tasks requiring autonomous completion by MLLM-driven agents.
 
+### Scaling Analysis
+
+Mean scores for GPT-4o-mini at five exploration time limits.
+
+| Task | 30 min | 60 min | 90 min | 120 min | 180 min |
+|:---|---:|---:|---:|---:|---:|
+| Search for a sunken ship (shallow water) | 4.5 | 19.9 | 25.0 | 35.6 | 42.0 |
+| Search for the aircraft (shallow water) | 9.7 | 23.2 | 24.5 | 48.2 | 52.0 |
+| Inspect the oil pipe (deep water) | 0.0 | 3.6 | 3.3 | 26.9 | 19.9 |
+| Search for a sunken ship (deep water) | 0.0 | 0.0 | 7.3 | 19.5 | 32.8 |
+
+### Memory Transfer
+
+Each model is evaluated without memory transfer (Baseline), with cross-task transfer (Point 1), and with transfer within the same task (Point 2). The table reports mean scores.
+
+| Task | GPT-4o-mini · Baseline | GPT-4o-mini · Point 1 | GPT-4o-mini · Point 2 | Qwen2.5-VL · Baseline | Qwen2.5-VL · Point 1 | Qwen2.5-VL · Point 2 |
+|:---|---:|---:|---:|---:|---:|---:|
+| Search for a sunken ship (shallow water) | 13.4 | 20.5 | 29.3 | 20.5 | 19.3 | 23.7 |
+| Search for the aircraft (shallow water) | 16.9 | 20.0 | 24.8 | 11.7 | 18.1 | 27.2 |
+| Inspect the oil pipe (deep water) | 15.8 | 9.2 | 23.5 | 6.6 | 10.6 | 17.4 |
+| Search for a sunken ship (deep water) | 12.8 | 10.2 | 18.3 | 8.2 | 7.0 | 18.4 |
+
 ## Perception Task
 
   <img src="asset/img/t2.png" align=center>
